@@ -1,0 +1,32 @@
+# Build outputs (.NET SDK style - matches net8.0-windows in your project)
+bin/
+obj/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+# Windows files
+Thumbs.db
+desktop.ini
+
+# Database local files
+*.mdf
+*.ldf
+*.sdf
+
+# Logs
+*.log
+
+# Local secrets/config overrides
+App.config.local
+appsettings.local.json

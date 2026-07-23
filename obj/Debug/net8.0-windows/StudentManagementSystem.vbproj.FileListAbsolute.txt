@@ -20,3 +20,4 @@ C:\Users\hp\Desktop\StudentManagementSystem\bin\Debug\net8.0-windows\Microsoft.E
 C:\Users\hp\Desktop\StudentManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
 C:\Users\hp\Desktop\StudentManagementSystem\bin\Debug\net8.0-windows\Npgsql.dll
 C:\Users\hp\Desktop\StudentManagementSystem\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\hp\Desktop\StudentManagementSystem\obj\Debug\net8.0-windows\StudentManagementSystem.sourcelink.json
